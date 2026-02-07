@@ -1,0 +1,734 @@
+[
+  {
+    "model_name": "Unweighted (Baseline)",
+    "n_samples": 1290,
+    "n_features": 1293,
+    "n_pd": 730,
+    "n_healthy": 560,
+    "studies": [
+      "Aho",
+      "Jo",
+      "Keshavarzian",
+      "Nishiwaki",
+      "Petrov",
+      "Tan",
+      "Zhang"
+    ],
+    "within_study": {
+      "mean_accuracy": 0.7294573643410852,
+      "std_accuracy": 0.016877163610137375,
+      "mean_auc": 0.8133806262230919,
+      "std_auc": 0.02189691970314223,
+      "fold_accuracies": [
+        0.7170542635658915,
+        0.7596899224806202,
+        0.7170542635658915,
+        0.7364341085271318,
+        0.7170542635658915
+      ],
+      "fold_aucs": [
+        0.7767857142857143,
+        0.8395303326810176,
+        0.8239359099804305,
+        0.8247920743639922,
+        0.8018590998043054
+      ]
+    },
+    "loso": {
+      "mean_accuracy": 0.624454820799279,
+      "std_accuracy": 0.07560839312347817,
+      "mean_auc": 0.6750730920912508,
+      "std_auc": 0.1184110429075159,
+      "study_results": [
+        {
+          "study": "Aho",
+          "n_samples": 131,
+          "n_pd": 103,
+          "n_healthy": 28,
+          "accuracy": 0.648854961832061,
+          "auc": 0.7597087378640776
+        },
+        {
+          "study": "Jo",
+          "n_samples": 172,
+          "n_pd": 106,
+          "n_healthy": 66,
+          "accuracy": 0.5755813953488372,
+          "auc": 0.5427387078330475
+        },
+        {
+          "study": "Keshavarzian",
+          "n_samples": 65,
+          "n_pd": 55,
+          "n_healthy": 10,
+          "accuracy": 0.5538461538461539,
+          "auc": 0.4636363636363636
+        },
+        {
+          "study": "Nishiwaki",
+          "n_samples": 360,
+          "n_pd": 144,
+          "n_healthy": 216,
+          "accuracy": 0.5194444444444445,
+          "auc": 0.7569444444444444
+        },
+        {
+          "study": "Petrov",
+          "n_samples": 162,
+          "n_pd": 71,
+          "n_healthy": 91,
+          "accuracy": 0.6234567901234568,
+          "auc": 0.6814734561213435
+        },
+        {
+          "study": "Tan",
+          "n_samples": 200,
+          "n_pd": 134,
+          "n_healthy": 66,
+          "accuracy": 0.705,
+          "auc": 0.699570330167345
+        },
+        {
+          "study": "Zhang",
+          "n_samples": 200,
+          "n_pd": 117,
+          "n_healthy": 83,
+          "accuracy": 0.745,
+          "auc": 0.8214396045721347
+        }
+      ]
+    },
+    "generalization_gap": 0.10500254354180616,
+    "top_20_features": [
+      [
+        "g__Ruthenibacterium",
+        0.02533479408436444
+      ],
+      [
+        "g__Faecalibacterium",
+        0.016908348486816875
+      ],
+      [
+        "g__Bifidobacterium",
+        0.015068432351237289
+      ],
+      [
+        "g__Alistipes",
+        0.014721839186111672
+      ],
+      [
+        "g__Akkermansia",
+        0.014166041996061609
+      ],
+      [
+        "g__Limosilactobacillus",
+        0.013112266373077937
+      ],
+      [
+        "g__Fusicatenibacter",
+        0.013024210573522006
+      ],
+      [
+        "g__Mesosutterella",
+        0.012328191519270853
+      ],
+      [
+        "g__Lactobacillus",
+        0.012057611318252512
+      ],
+      [
+        "g__CAG-83",
+        0.011210438493714298
+      ],
+      [
+        "g__Limiplasma",
+        0.010958176933716061
+      ],
+      [
+        "g__Blautia_A",
+        0.010748013247032145
+      ],
+      [
+        "g__UBA4285",
+        0.010375653205051008
+      ],
+      [
+        "g__Roseburia",
+        0.010057993993293221
+      ],
+      [
+        "g__Ventrimonas",
+        0.009922617233596281
+      ],
+      [
+        "g__Streptococcus",
+        0.009889456245879879
+      ],
+      [
+        "g__Copromonas",
+        0.009627739949290816
+      ],
+      [
+        "g__Scatomorpha",
+        0.009518837096977354
+      ],
+      [
+        "g__Anaerofustis",
+        0.00932615870005871
+      ],
+      [
+        "g__Dysosmobacter",
+        0.009260640071928776
+      ]
+    ]
+  },
+  {
+    "model_name": "WIS (Impact Score Weighted)",
+    "n_samples": 1290,
+    "n_features": 1293,
+    "n_pd": 730,
+    "n_healthy": 560,
+    "studies": [
+      "Aho",
+      "Jo",
+      "Keshavarzian",
+      "Nishiwaki",
+      "Petrov",
+      "Tan",
+      "Zhang"
+    ],
+    "within_study": {
+      "mean_accuracy": 0.7294573643410852,
+      "std_accuracy": 0.016877163610137375,
+      "mean_auc": 0.8133806262230919,
+      "std_auc": 0.02189691970314223,
+      "fold_accuracies": [
+        0.7170542635658915,
+        0.7596899224806202,
+        0.7170542635658915,
+        0.7364341085271318,
+        0.7170542635658915
+      ],
+      "fold_aucs": [
+        0.7767857142857143,
+        0.8395303326810176,
+        0.8239359099804305,
+        0.8247920743639922,
+        0.8018590998043054
+      ]
+    },
+    "loso": {
+      "mean_accuracy": 0.624454820799279,
+      "std_accuracy": 0.07560839312347817,
+      "mean_auc": 0.6750730920912508,
+      "std_auc": 0.1184110429075159,
+      "study_results": [
+        {
+          "study": "Aho",
+          "n_samples": 131,
+          "n_pd": 103,
+          "n_healthy": 28,
+          "accuracy": 0.648854961832061,
+          "auc": 0.7597087378640776
+        },
+        {
+          "study": "Jo",
+          "n_samples": 172,
+          "n_pd": 106,
+          "n_healthy": 66,
+          "accuracy": 0.5755813953488372,
+          "auc": 0.5427387078330475
+        },
+        {
+          "study": "Keshavarzian",
+          "n_samples": 65,
+          "n_pd": 55,
+          "n_healthy": 10,
+          "accuracy": 0.5538461538461539,
+          "auc": 0.4636363636363636
+        },
+        {
+          "study": "Nishiwaki",
+          "n_samples": 360,
+          "n_pd": 144,
+          "n_healthy": 216,
+          "accuracy": 0.5194444444444445,
+          "auc": 0.7569444444444444
+        },
+        {
+          "study": "Petrov",
+          "n_samples": 162,
+          "n_pd": 71,
+          "n_healthy": 91,
+          "accuracy": 0.6234567901234568,
+          "auc": 0.6814734561213435
+        },
+        {
+          "study": "Tan",
+          "n_samples": 200,
+          "n_pd": 134,
+          "n_healthy": 66,
+          "accuracy": 0.705,
+          "auc": 0.699570330167345
+        },
+        {
+          "study": "Zhang",
+          "n_samples": 200,
+          "n_pd": 117,
+          "n_healthy": 83,
+          "accuracy": 0.745,
+          "auc": 0.8214396045721347
+        }
+      ]
+    },
+    "generalization_gap": 0.10500254354180616,
+    "top_20_features": [
+      [
+        "g__Ruthenibacterium",
+        0.02533479408436444
+      ],
+      [
+        "g__Faecalibacterium",
+        0.016908348486816875
+      ],
+      [
+        "g__Bifidobacterium",
+        0.015068432351237289
+      ],
+      [
+        "g__Alistipes",
+        0.014721839186111672
+      ],
+      [
+        "g__Akkermansia",
+        0.014166041996061609
+      ],
+      [
+        "g__Limosilactobacillus",
+        0.013112266373077937
+      ],
+      [
+        "g__Fusicatenibacter",
+        0.013024210573522006
+      ],
+      [
+        "g__Mesosutterella",
+        0.012328191519270853
+      ],
+      [
+        "g__Lactobacillus",
+        0.012057611318252512
+      ],
+      [
+        "g__CAG-83",
+        0.011210438493714298
+      ],
+      [
+        "g__Limiplasma",
+        0.010958176933716061
+      ],
+      [
+        "g__Blautia_A",
+        0.010748013247032145
+      ],
+      [
+        "g__UBA4285",
+        0.010375653205051008
+      ],
+      [
+        "g__Roseburia",
+        0.010057993993293221
+      ],
+      [
+        "g__Ventrimonas",
+        0.009922617233596281
+      ],
+      [
+        "g__Streptococcus",
+        0.009889456245879879
+      ],
+      [
+        "g__Copromonas",
+        0.009627739949290816
+      ],
+      [
+        "g__Scatomorpha",
+        0.009518837096977354
+      ],
+      [
+        "g__Anaerofustis",
+        0.00932615870005871
+      ],
+      [
+        "g__Dysosmobacter",
+        0.009260640071928776
+      ]
+    ]
+  },
+  {
+    "model_name": "WES (Effect Size Weighted)",
+    "n_samples": 1290,
+    "n_features": 1293,
+    "n_pd": 730,
+    "n_healthy": 560,
+    "studies": [
+      "Aho",
+      "Jo",
+      "Keshavarzian",
+      "Nishiwaki",
+      "Petrov",
+      "Tan",
+      "Zhang"
+    ],
+    "within_study": {
+      "mean_accuracy": 0.7294573643410852,
+      "std_accuracy": 0.016877163610137375,
+      "mean_auc": 0.8133806262230919,
+      "std_auc": 0.02189691970314223,
+      "fold_accuracies": [
+        0.7170542635658915,
+        0.7596899224806202,
+        0.7170542635658915,
+        0.7364341085271318,
+        0.7170542635658915
+      ],
+      "fold_aucs": [
+        0.7767857142857143,
+        0.8395303326810176,
+        0.8239359099804305,
+        0.8247920743639922,
+        0.8018590998043054
+      ]
+    },
+    "loso": {
+      "mean_accuracy": 0.624454820799279,
+      "std_accuracy": 0.07560839312347817,
+      "mean_auc": 0.6750730920912508,
+      "std_auc": 0.1184110429075159,
+      "study_results": [
+        {
+          "study": "Aho",
+          "n_samples": 131,
+          "n_pd": 103,
+          "n_healthy": 28,
+          "accuracy": 0.648854961832061,
+          "auc": 0.7597087378640776
+        },
+        {
+          "study": "Jo",
+          "n_samples": 172,
+          "n_pd": 106,
+          "n_healthy": 66,
+          "accuracy": 0.5755813953488372,
+          "auc": 0.5427387078330475
+        },
+        {
+          "study": "Keshavarzian",
+          "n_samples": 65,
+          "n_pd": 55,
+          "n_healthy": 10,
+          "accuracy": 0.5538461538461539,
+          "auc": 0.4636363636363636
+        },
+        {
+          "study": "Nishiwaki",
+          "n_samples": 360,
+          "n_pd": 144,
+          "n_healthy": 216,
+          "accuracy": 0.5194444444444445,
+          "auc": 0.7569444444444444
+        },
+        {
+          "study": "Petrov",
+          "n_samples": 162,
+          "n_pd": 71,
+          "n_healthy": 91,
+          "accuracy": 0.6234567901234568,
+          "auc": 0.6814734561213435
+        },
+        {
+          "study": "Tan",
+          "n_samples": 200,
+          "n_pd": 134,
+          "n_healthy": 66,
+          "accuracy": 0.705,
+          "auc": 0.699570330167345
+        },
+        {
+          "study": "Zhang",
+          "n_samples": 200,
+          "n_pd": 117,
+          "n_healthy": 83,
+          "accuracy": 0.745,
+          "auc": 0.8214396045721347
+        }
+      ]
+    },
+    "generalization_gap": 0.10500254354180616,
+    "top_20_features": [
+      [
+        "g__Ruthenibacterium",
+        0.02533479408436444
+      ],
+      [
+        "g__Faecalibacterium",
+        0.016908348486816875
+      ],
+      [
+        "g__Bifidobacterium",
+        0.015068432351237289
+      ],
+      [
+        "g__Alistipes",
+        0.014721839186111672
+      ],
+      [
+        "g__Akkermansia",
+        0.014166041996061609
+      ],
+      [
+        "g__Limosilactobacillus",
+        0.013112266373077937
+      ],
+      [
+        "g__Fusicatenibacter",
+        0.013024210573522006
+      ],
+      [
+        "g__Mesosutterella",
+        0.012328191519270853
+      ],
+      [
+        "g__Lactobacillus",
+        0.012057611318252512
+      ],
+      [
+        "g__CAG-83",
+        0.011210438493714298
+      ],
+      [
+        "g__Limiplasma",
+        0.010958176933716061
+      ],
+      [
+        "g__Blautia_A",
+        0.010748013247032145
+      ],
+      [
+        "g__UBA4285",
+        0.010375653205051008
+      ],
+      [
+        "g__Roseburia",
+        0.010057993993293221
+      ],
+      [
+        "g__Ventrimonas",
+        0.009922617233596281
+      ],
+      [
+        "g__Streptococcus",
+        0.009889456245879879
+      ],
+      [
+        "g__Copromonas",
+        0.009627739949290816
+      ],
+      [
+        "g__Scatomorpha",
+        0.009518837096977354
+      ],
+      [
+        "g__Anaerofustis",
+        0.00932615870005871
+      ],
+      [
+        "g__Dysosmobacter",
+        0.009260640071928776
+      ]
+    ]
+  },
+  {
+    "model_name": "WR (Robustness Weighted)",
+    "n_samples": 1290,
+    "n_features": 1293,
+    "n_pd": 730,
+    "n_healthy": 560,
+    "studies": [
+      "Aho",
+      "Jo",
+      "Keshavarzian",
+      "Nishiwaki",
+      "Petrov",
+      "Tan",
+      "Zhang"
+    ],
+    "within_study": {
+      "mean_accuracy": 0.7294573643410852,
+      "std_accuracy": 0.016877163610137375,
+      "mean_auc": 0.8133806262230919,
+      "std_auc": 0.02189691970314223,
+      "fold_accuracies": [
+        0.7170542635658915,
+        0.7596899224806202,
+        0.7170542635658915,
+        0.7364341085271318,
+        0.7170542635658915
+      ],
+      "fold_aucs": [
+        0.7767857142857143,
+        0.8395303326810176,
+        0.8239359099804305,
+        0.8247920743639922,
+        0.8018590998043054
+      ]
+    },
+    "loso": {
+      "mean_accuracy": 0.624454820799279,
+      "std_accuracy": 0.07560839312347817,
+      "mean_auc": 0.6750730920912508,
+      "std_auc": 0.1184110429075159,
+      "study_results": [
+        {
+          "study": "Aho",
+          "n_samples": 131,
+          "n_pd": 103,
+          "n_healthy": 28,
+          "accuracy": 0.648854961832061,
+          "auc": 0.7597087378640776
+        },
+        {
+          "study": "Jo",
+          "n_samples": 172,
+          "n_pd": 106,
+          "n_healthy": 66,
+          "accuracy": 0.5755813953488372,
+          "auc": 0.5427387078330475
+        },
+        {
+          "study": "Keshavarzian",
+          "n_samples": 65,
+          "n_pd": 55,
+          "n_healthy": 10,
+          "accuracy": 0.5538461538461539,
+          "auc": 0.4636363636363636
+        },
+        {
+          "study": "Nishiwaki",
+          "n_samples": 360,
+          "n_pd": 144,
+          "n_healthy": 216,
+          "accuracy": 0.5194444444444445,
+          "auc": 0.7569444444444444
+        },
+        {
+          "study": "Petrov",
+          "n_samples": 162,
+          "n_pd": 71,
+          "n_healthy": 91,
+          "accuracy": 0.6234567901234568,
+          "auc": 0.6814734561213435
+        },
+        {
+          "study": "Tan",
+          "n_samples": 200,
+          "n_pd": 134,
+          "n_healthy": 66,
+          "accuracy": 0.705,
+          "auc": 0.699570330167345
+        },
+        {
+          "study": "Zhang",
+          "n_samples": 200,
+          "n_pd": 117,
+          "n_healthy": 83,
+          "accuracy": 0.745,
+          "auc": 0.8214396045721347
+        }
+      ]
+    },
+    "generalization_gap": 0.10500254354180616,
+    "top_20_features": [
+      [
+        "g__Ruthenibacterium",
+        0.02533479408436444
+      ],
+      [
+        "g__Faecalibacterium",
+        0.016908348486816875
+      ],
+      [
+        "g__Bifidobacterium",
+        0.015068432351237289
+      ],
+      [
+        "g__Alistipes",
+        0.014721839186111672
+      ],
+      [
+        "g__Akkermansia",
+        0.014166041996061609
+      ],
+      [
+        "g__Limosilactobacillus",
+        0.013112266373077937
+      ],
+      [
+        "g__Fusicatenibacter",
+        0.013024210573522006
+      ],
+      [
+        "g__Mesosutterella",
+        0.012328191519270853
+      ],
+      [
+        "g__Lactobacillus",
+        0.012057611318252512
+      ],
+      [
+        "g__CAG-83",
+        0.011210438493714298
+      ],
+      [
+        "g__Limiplasma",
+        0.010958176933716061
+      ],
+      [
+        "g__Blautia_A",
+        0.010748013247032145
+      ],
+      [
+        "g__UBA4285",
+        0.010375653205051008
+      ],
+      [
+        "g__Roseburia",
+        0.010057993993293221
+      ],
+      [
+        "g__Ventrimonas",
+        0.009922617233596281
+      ],
+      [
+        "g__Streptococcus",
+        0.009889456245879879
+      ],
+      [
+        "g__Copromonas",
+        0.009627739949290816
+      ],
+      [
+        "g__Scatomorpha",
+        0.009518837096977354
+      ],
+      [
+        "g__Anaerofustis",
+        0.00932615870005871
+      ],
+      [
+        "g__Dysosmobacter",
+        0.009260640071928776
+      ]
+    ]
+  }
+]

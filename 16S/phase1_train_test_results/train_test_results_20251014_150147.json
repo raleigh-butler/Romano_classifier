@@ -1,0 +1,210 @@
+{
+  "timestamp": "20251014_150147",
+  "model": "WR (Robustness Weighted) with Phylogenetic Aggregates",
+  "n_features": 1718,
+  "train_set": {
+    "n_samples": 1032,
+    "n_pd": 584,
+    "n_hc": 448,
+    "accuracy": 0.9709302325581395,
+    "auc": 0.9974735506360078
+  },
+  "test_set": {
+    "n_samples": 258,
+    "n_pd": 146,
+    "n_hc": 112,
+    "accuracy": 0.7325581395348837,
+    "auc": 0.8302348336594911,
+    "confusion_matrix": {
+      "true_negatives": 67,
+      "false_positives": 45,
+      "false_negatives": 24,
+      "true_positives": 122
+    },
+    "sensitivity": 0.8356164383561644,
+    "specificity": 0.5982142857142857,
+    "precision": 0.7305389221556886
+  },
+  "top_20_features": [
+    {
+      "feature": "g__Ruthenibacterium",
+      "importance": 0.016579026312954874,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 1.3694728162375814e-16,
+      "pd_mean": 0.004710638110929403,
+      "hc_mean": 0.00200192945707859
+    },
+    {
+      "feature": "Order_Lachnospirales",
+      "importance": 0.01139181163490849,
+      "direction": "HC_elevated",
+      "symbol": "\u2193",
+      "p_value": 5.884156996310755e-06,
+      "pd_mean": 0.09159605317744142,
+      "hc_mean": 0.11494016337815989
+    },
+    {
+      "feature": "Phylum_Actinomycetota",
+      "importance": 0.010989823117357134,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 1.0462596468531275e-13,
+      "pd_mean": 0.07131832003457172,
+      "hc_mean": 0.043541365659873564
+    },
+    {
+      "feature": "g__Akkermansia",
+      "importance": 0.00932766827435728,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 0.0003387097769612395,
+      "pd_mean": 0.03682891970031202,
+      "hc_mean": 0.014258611769462774
+    },
+    {
+      "feature": "g__Faecalibacterium",
+      "importance": 0.008931172655371591,
+      "direction": "HC_elevated",
+      "symbol": "\u2193",
+      "p_value": 3.03333719166951e-08,
+      "pd_mean": 0.05986074545663919,
+      "hc_mean": 0.0816557543929574
+    },
+    {
+      "feature": "g__Agathobacter",
+      "importance": 0.008562843927666075,
+      "direction": "HC_elevated",
+      "symbol": "\u2193",
+      "p_value": 6.76217285445746e-09,
+      "pd_mean": 0.012194617626519437,
+      "hc_mean": 0.022117939017336736
+    },
+    {
+      "feature": "Family_Akkermansiaceae",
+      "importance": 0.0081657796857536,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 0.0003387097769612395,
+      "pd_mean": 0.03682891970031202,
+      "hc_mean": 0.014258611769462774
+    },
+    {
+      "feature": "g__Roseburia",
+      "importance": 0.008157278894715547,
+      "direction": "HC_elevated",
+      "symbol": "\u2193",
+      "p_value": 3.3532316949260146e-11,
+      "pd_mean": 0.004047698448790693,
+      "hc_mean": 0.006316185723402044
+    },
+    {
+      "feature": "Family_Lachnospiraceae",
+      "importance": 0.00811020866698718,
+      "direction": "HC_elevated",
+      "symbol": "\u2193",
+      "p_value": 3.6645978562500813e-06,
+      "pd_mean": 0.08952705433479743,
+      "hc_mean": 0.11320864539708765
+    },
+    {
+      "feature": "g__Alistipes",
+      "importance": 0.008044461783824315,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 2.8891879566294155e-07,
+      "pd_mean": 0.0305390434911724,
+      "hc_mean": 0.019993273090259202
+    },
+    {
+      "feature": "Family_Rikenellaceae",
+      "importance": 0.007910337834690773,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 2.916272966803768e-07,
+      "pd_mean": 0.03107567550353779,
+      "hc_mean": 0.020507528215179253
+    },
+    {
+      "feature": "Order_Verrucomicrobiales",
+      "importance": 0.007582881705568562,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 0.0003387097769612395,
+      "pd_mean": 0.03682891970031202,
+      "hc_mean": 0.014258611769462774
+    },
+    {
+      "feature": "g__Mesosutterella",
+      "importance": 0.007568037360856439,
+      "direction": "HC_elevated",
+      "symbol": "\u2193",
+      "p_value": 2.543411643104973e-13,
+      "pd_mean": 0.0004492571646102555,
+      "hc_mean": 0.0013614203946780386
+    },
+    {
+      "feature": "Phylum_Verrucomicrobiota",
+      "importance": 0.00751391477950837,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 0.00011145769304026496,
+      "pd_mean": 0.03696309970775203,
+      "hc_mean": 0.014291695658680064
+    },
+    {
+      "feature": "Order_Peptostreptococcales",
+      "importance": 0.00725329892170103,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 4.298344950284168e-07,
+      "pd_mean": 0.01838778737528936,
+      "hc_mean": 0.008408228969668266
+    },
+    {
+      "feature": "Family_Bifidobacteriaceae",
+      "importance": 0.007135899946323181,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 8.119647509292181e-08,
+      "pd_mean": 0.047974797037650854,
+      "hc_mean": 0.02893752208320883
+    },
+    {
+      "feature": "Class_Clostridia",
+      "importance": 0.00704377727955414,
+      "direction": "HC_elevated",
+      "symbol": "\u2193",
+      "p_value": 0.00559197565330501,
+      "pd_mean": 0.2579290277085956,
+      "hc_mean": 0.2818397742056517
+    },
+    {
+      "feature": "Class_Actinomycetes",
+      "importance": 0.007020408158001571,
+      "direction": "PD_elevated",
+      "symbol": "\u2191",
+      "p_value": 6.570299598515198e-12,
+      "pd_mean": 0.05241335777101067,
+      "hc_mean": 0.030493256635764632
+    },
+    {
+      "feature": "g__Blautia_A",
+      "importance": 0.006863246515613963,
+      "direction": "not_significant",
+      "symbol": "=",
+      "p_value": 0.39342550993587744,
+      "pd_mean": 0.039538897113150645,
+      "hc_mean": 0.04635157911422063
+    },
+    {
+      "feature": "Family_Prevotellaceae",
+      "importance": 0.006854437374773609,
+      "direction": "HC_elevated",
+      "symbol": "\u2193",
+      "p_value": 1.4235278333562295e-07,
+      "pd_mean": 0.05134921447887146,
+      "hc_mean": 0.09545232724870835
+    }
+  ]
+}

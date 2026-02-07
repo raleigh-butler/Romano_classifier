@@ -1,0 +1,180 @@
+================================================================================
+PHASE 1: 16S RF CLASSIFIER WITH PHYLOGENETIC AGGREGATES - SUMMARY
+================================================================================
+
+Date: 2025-10-14 14:50:02
+Dataset: 16S genus-level data WITH phylogenetic aggregates
+Samples: 1,290 (7 studies)
+Features: ~1,293 genera + Family/Order/Class/Phylum aggregates
+
+================================================================================
+COMPARISON RESULTS
+================================================================================
+
+Model                          Within-Study         LOSO          Gap     LOSO AUC
+--------------------------------------------------------------------------------
+Unweighted (Baseline)                 73.7%        62.3%        11.4%       0.6809
+WIS (Impact Score Weighted)           73.6%        62.1%        11.5%       0.6805
+WES (Effect Size Weighted)            73.2%        61.5%        11.6%       0.6643
+WR (Robustness Weighted)              73.5%        62.6%        10.9%       0.6840
+
+================================================================================
+KEY FINDINGS
+================================================================================
+
+Best LOSO Accuracy: WR (Robustness Weighted)
+  - Accuracy: 62.6%
+  - AUC: 0.6840
+
+Smallest Generalization Gap: WR (Robustness Weighted)
+  - Gap: 10.9%
+
+================================================================================
+DETAILED LOSO RESULTS BY STUDY
+================================================================================
+
+
+Unweighted (Baseline):
+----------------------------------------
+  Aho                  Acc:  65.6% AUC: 0.7549 (n=131)
+  Jo                   Acc:  60.5% AUC: 0.5752 (n=172)
+  Keshavarzian         Acc:  50.8% AUC: 0.5073 (n=65)
+  Nishiwaki            Acc:  54.7% AUC: 0.7767 (n=360)
+  Petrov               Acc:  59.3% AUC: 0.6152 (n=162)
+  Tan                  Acc:  70.0% AUC: 0.7191 (n=200)
+  Zhang                Acc:  75.5% AUC: 0.8182 (n=200)
+
+WIS (Impact Score Weighted):
+----------------------------------------
+  Aho                  Acc:  64.9% AUC: 0.7490 (n=131)
+  Jo                   Acc:  58.1% AUC: 0.5585 (n=172)
+  Keshavarzian         Acc:  53.8% AUC: 0.5127 (n=65)
+  Nishiwaki            Acc:  53.3% AUC: 0.7891 (n=360)
+  Petrov               Acc:  61.1% AUC: 0.6273 (n=162)
+  Tan                  Acc:  69.5% AUC: 0.7012 (n=200)
+  Zhang                Acc:  74.0% AUC: 0.8257 (n=200)
+
+WES (Effect Size Weighted):
+----------------------------------------
+  Aho                  Acc:  65.6% AUC: 0.7379 (n=131)
+  Jo                   Acc:  58.1% AUC: 0.5619 (n=172)
+  Keshavarzian         Acc:  49.2% AUC: 0.4564 (n=65)
+  Nishiwaki            Acc:  54.2% AUC: 0.7711 (n=360)
+  Petrov               Acc:  58.0% AUC: 0.5858 (n=162)
+  Tan                  Acc:  69.0% AUC: 0.7145 (n=200)
+  Zhang                Acc:  76.5% AUC: 0.8229 (n=200)
+
+WR (Robustness Weighted):
+----------------------------------------
+  Aho                  Acc:  63.4% AUC: 0.7555 (n=131)
+  Jo                   Acc:  59.9% AUC: 0.5729 (n=172)
+  Keshavarzian         Acc:  53.8% AUC: 0.4982 (n=65)
+  Nishiwaki            Acc:  55.3% AUC: 0.7896 (n=360)
+  Petrov               Acc:  60.5% AUC: 0.6295 (n=162)
+  Tan                  Acc:  70.0% AUC: 0.7260 (n=200)
+  Zhang                Acc:  75.5% AUC: 0.8163 (n=200)
+
+================================================================================
+TOP FEATURES WITH PD/HC DIRECTIONALITY
+================================================================================
+
+
+Unweighted (Baseline):
+--------------------------------------------------------------------------------
+Rank   Dir  Feature                                  Importance   P-value   
+--------------------------------------------------------------------------------
+1      PD↑  g__Ruthenibacterium                      0.015196     0.0000    
+2      PD↑  Phylum_Actinomycetota                    0.009446     0.0000    
+3      HC↑  g__Faecalibacterium                      0.009134     0.0000    
+4      PD↑  Family_Eubacteriaceae                    0.008692     0.0000    
+5      PD↑  g__Limiplasma                            0.008675     0.0000    
+6      PD↑  g__Lactobacillus                         0.008539     0.0000    
+7      HC↑  g__Fusicatenibacter                      0.008364     0.0000    
+8      PD↑  Class_Bacilli                            0.008170     0.0000    
+9      PD↑  Family_Rikenellaceae                     0.008157     0.0000    
+10     HC↑  g__Roseburia                             0.008146     0.0000    
+11     PD↑  Class_Actinomycetes                      0.008034     0.0000    
+12     HC↑  g__Mesosutterella                        0.007873     0.0000    
+13     PD↑  g__Akkermansia                           0.007870     0.0001    
+14     PD↑  g__Alistipes                             0.007766     0.0000    
+15     PD↑  g__Limosilactobacillus                   0.007632     0.0000    
+
+Directionality Summary:
+  PD-elevated features: 289
+  HC-elevated features: 97
+  Not significant: 1332
+
+WIS (Impact Score Weighted):
+--------------------------------------------------------------------------------
+Rank   Dir  Feature                                  Importance   P-value   
+--------------------------------------------------------------------------------
+1      PD↑  g__Ruthenibacterium                      0.014143     0.0000    
+2      PD↑  g__Alistipes                             0.009048     0.0000    
+3      PD↑  Phylum_Actinomycetota                    0.008912     0.0000    
+4      HC↑  g__Faecalibacterium                      0.008868     0.0000    
+5      PD↑  Family_Rikenellaceae                     0.008852     0.0000    
+6      PD↑  Family_Eubacteriaceae                    0.008797     0.0000    
+7      PD↑  Class_Bacilli                            0.008696     0.0000    
+8      HC↑  Family_Lachnospiraceae                   0.008534     0.0000    
+9      PD↑  Family_Lactobacillaceae                  0.008450     0.0000    
+10     HC↑  g__Mesosutterella                        0.008033     0.0000    
+11     PD↑  Order_Bifidobacteriales                  0.007869     0.0000    
+12     HC↑  Order_Lachnospirales                     0.007738     0.0000    
+13     PD↑  g__Scatomorpha                           0.007557     0.0000    
+14     HC↑  g__Roseburia                             0.007547     0.0000    
+15     HC↑  g__Agathobacter                          0.007483     0.0000    
+
+Directionality Summary:
+  PD-elevated features: 288
+  HC-elevated features: 98
+  Not significant: 1332
+
+WES (Effect Size Weighted):
+--------------------------------------------------------------------------------
+Rank   Dir  Feature                                  Importance   P-value   
+--------------------------------------------------------------------------------
+1      PD↑  g__Ruthenibacterium                      0.015283     0.0000    
+2      PD↑  Phylum_Actinomycetota                    0.013204     0.0000    
+3      PD↑  Class_Actinomycetes                      0.011892     0.0000    
+4      HC↑  g__Faecalibacterium                      0.009656     0.0000    
+5      PD↑  g__Alistipes                             0.009563     0.0000    
+6      PD↑  Family_Eubacteriaceae                    0.009062     0.0000    
+7      PD↑  Phylum_Verrucomicrobiota                 0.008791     0.0000    
+8      PD↑  Family_Rikenellaceae                     0.008789     0.0000    
+9      n.s. Order_Lachnospirales                     0.008513     0.2115    
+10     PD↑  Order_Verrucomicrobiales                 0.008282     0.0001    
+11     PD↑  g__Lactobacillus                         0.008208     0.0000    
+12     PD↑  Order_Bifidobacteriales                  0.008203     0.0000    
+13     HC↑  g__Mesosutterella                        0.008140     0.0000    
+14     HC↑  g__Roseburia                             0.008121     0.0000    
+15     PD↑  g__Limosilactobacillus                   0.008049     0.0000    
+
+Directionality Summary:
+  PD-elevated features: 291
+  HC-elevated features: 86
+  Not significant: 1341
+
+WR (Robustness Weighted):
+--------------------------------------------------------------------------------
+Rank   Dir  Feature                                  Importance   P-value   
+--------------------------------------------------------------------------------
+1      PD↑  g__Ruthenibacterium                      0.014344     0.0000    
+2      PD↑  g__Lactobacillus                         0.008907     0.0000    
+3      HC↑  g__Faecalibacterium                      0.008893     0.0000    
+4      PD↑  Phylum_Actinomycetota                    0.008680     0.0000    
+5      PD↑  Family_Eubacteriaceae                    0.008361     0.0000    
+6      PD↑  g__Limiplasma                            0.008342     0.0000    
+7      PD↑  g__Akkermansia                           0.008251     0.0001    
+8      HC↑  g__Fusicatenibacter                      0.008247     0.0000    
+9      HC↑  g__Roseburia                             0.008095     0.0000    
+10     HC↑  Order_Lachnospirales                     0.007941     0.0000    
+11     PD↑  g__Limosilactobacillus                   0.007883     0.0000    
+12     PD↑  Family_Rikenellaceae                     0.007863     0.0000    
+13     HC↑  g__Mesosutterella                        0.007816     0.0000    
+14     HC↑  Family_Lachnospiraceae                   0.007765     0.0000    
+15     PD↑  Class_Bacilli                            0.007523     0.0000    
+
+Directionality Summary:
+  PD-elevated features: 289
+  HC-elevated features: 97
+  Not significant: 1332

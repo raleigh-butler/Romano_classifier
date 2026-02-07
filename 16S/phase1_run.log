@@ -1,0 +1,224 @@
+================================================================================
+PHASE 1: 16S RANDOM FOREST CLASSIFIER
+================================================================================
+
+================================================================================
+LOADING DATA
+================================================================================
+
+Loading UNWEIGHTED data...
+  Part1: (1290, 649)
+  Part2: (1290, 650)
+  Merged: (1290, 1296)
+  Total features: 1293
+
+Loading WIS (Impact Score) data...
+  Part1: (1290, 649)
+  Part2: (1290, 650)
+  Merged: (1290, 1296)
+  Total features: 1293
+
+Loading WES (Effect Size) data...
+  Part1: (1290, 649)
+  Part2: (1290, 650)
+  Merged: (1290, 1296)
+  Total features: 1293
+
+Loading WR (Robustness) data...
+  Part1: (1290, 649)
+  Part2: (1290, 650)
+  Merged: (1290, 1296)
+  Total features: 1293
+
+================================================================================
+TRAINING ALL MODELS
+================================================================================
+
+================================================================================
+TRAINING: Unweighted (Baseline)
+================================================================================
+
+--- Within-Study Cross-Validation (5-fold) ---
+  Fold 1: Acc=0.7171, AUC=0.7768
+  Fold 2: Acc=0.7597, AUC=0.8395
+  Fold 3: Acc=0.7171, AUC=0.8239
+  Fold 4: Acc=0.7364, AUC=0.8248
+  Fold 5: Acc=0.7171, AUC=0.8019
+
+Within-Study Mean Accuracy: 0.7295 ± 0.0169
+Within-Study Mean AUC: 0.8134 ± 0.0219
+
+--- Leave-One-Study-Out Validation ---
+  Left out Aho: Acc=0.6489, AUC=0.7597 (n=131)
+  Left out Jo: Acc=0.5756, AUC=0.5427 (n=172)
+  Left out Keshavarzian: Acc=0.5538, AUC=0.4636 (n=65)
+  Left out Nishiwaki: Acc=0.5194, AUC=0.7569 (n=360)
+  Left out Petrov: Acc=0.6235, AUC=0.6815 (n=162)
+  Left out Tan: Acc=0.7050, AUC=0.6996 (n=200)
+  Left out Zhang: Acc=0.7450, AUC=0.8214 (n=200)
+
+LOSO Mean Accuracy: 0.6245 ± 0.0756
+LOSO Mean AUC: 0.6751 ± 0.1184
+
+Generalization Gap: 0.1050 (10.5%)
+
+--- Training final model on all data ---
+
+Top 10 Important Features:
+  1. g__Ruthenibacterium: 0.025335
+  2. g__Faecalibacterium: 0.016908
+  3. g__Bifidobacterium: 0.015068
+  4. g__Alistipes: 0.014722
+  5. g__Akkermansia: 0.014166
+  6. g__Limosilactobacillus: 0.013112
+  7. g__Fusicatenibacter: 0.013024
+  8. g__Mesosutterella: 0.012328
+  9. g__Lactobacillus: 0.012058
+  10. g__CAG-83: 0.011210
+
+================================================================================
+TRAINING: WIS (Impact Score Weighted)
+================================================================================
+
+--- Within-Study Cross-Validation (5-fold) ---
+  Fold 1: Acc=0.7171, AUC=0.7768
+  Fold 2: Acc=0.7597, AUC=0.8395
+  Fold 3: Acc=0.7171, AUC=0.8239
+  Fold 4: Acc=0.7364, AUC=0.8248
+  Fold 5: Acc=0.7171, AUC=0.8019
+
+Within-Study Mean Accuracy: 0.7295 ± 0.0169
+Within-Study Mean AUC: 0.8134 ± 0.0219
+
+--- Leave-One-Study-Out Validation ---
+  Left out Aho: Acc=0.6489, AUC=0.7597 (n=131)
+  Left out Jo: Acc=0.5756, AUC=0.5427 (n=172)
+  Left out Keshavarzian: Acc=0.5538, AUC=0.4636 (n=65)
+  Left out Nishiwaki: Acc=0.5194, AUC=0.7569 (n=360)
+  Left out Petrov: Acc=0.6235, AUC=0.6815 (n=162)
+  Left out Tan: Acc=0.7050, AUC=0.6996 (n=200)
+  Left out Zhang: Acc=0.7450, AUC=0.8214 (n=200)
+
+LOSO Mean Accuracy: 0.6245 ± 0.0756
+LOSO Mean AUC: 0.6751 ± 0.1184
+
+Generalization Gap: 0.1050 (10.5%)
+
+--- Training final model on all data ---
+
+Top 10 Important Features:
+  1. g__Ruthenibacterium: 0.025335
+  2. g__Faecalibacterium: 0.016908
+  3. g__Bifidobacterium: 0.015068
+  4. g__Alistipes: 0.014722
+  5. g__Akkermansia: 0.014166
+  6. g__Limosilactobacillus: 0.013112
+  7. g__Fusicatenibacter: 0.013024
+  8. g__Mesosutterella: 0.012328
+  9. g__Lactobacillus: 0.012058
+  10. g__CAG-83: 0.011210
+
+================================================================================
+TRAINING: WES (Effect Size Weighted)
+================================================================================
+
+--- Within-Study Cross-Validation (5-fold) ---
+  Fold 1: Acc=0.7171, AUC=0.7768
+  Fold 2: Acc=0.7597, AUC=0.8395
+  Fold 3: Acc=0.7171, AUC=0.8239
+  Fold 4: Acc=0.7364, AUC=0.8248
+  Fold 5: Acc=0.7171, AUC=0.8019
+
+Within-Study Mean Accuracy: 0.7295 ± 0.0169
+Within-Study Mean AUC: 0.8134 ± 0.0219
+
+--- Leave-One-Study-Out Validation ---
+  Left out Aho: Acc=0.6489, AUC=0.7597 (n=131)
+  Left out Jo: Acc=0.5756, AUC=0.5427 (n=172)
+  Left out Keshavarzian: Acc=0.5538, AUC=0.4636 (n=65)
+  Left out Nishiwaki: Acc=0.5194, AUC=0.7569 (n=360)
+  Left out Petrov: Acc=0.6235, AUC=0.6815 (n=162)
+  Left out Tan: Acc=0.7050, AUC=0.6996 (n=200)
+  Left out Zhang: Acc=0.7450, AUC=0.8214 (n=200)
+
+LOSO Mean Accuracy: 0.6245 ± 0.0756
+LOSO Mean AUC: 0.6751 ± 0.1184
+
+Generalization Gap: 0.1050 (10.5%)
+
+--- Training final model on all data ---
+
+Top 10 Important Features:
+  1. g__Ruthenibacterium: 0.025335
+  2. g__Faecalibacterium: 0.016908
+  3. g__Bifidobacterium: 0.015068
+  4. g__Alistipes: 0.014722
+  5. g__Akkermansia: 0.014166
+  6. g__Limosilactobacillus: 0.013112
+  7. g__Fusicatenibacter: 0.013024
+  8. g__Mesosutterella: 0.012328
+  9. g__Lactobacillus: 0.012058
+  10. g__CAG-83: 0.011210
+
+================================================================================
+TRAINING: WR (Robustness Weighted)
+================================================================================
+
+--- Within-Study Cross-Validation (5-fold) ---
+  Fold 1: Acc=0.7171, AUC=0.7768
+  Fold 2: Acc=0.7597, AUC=0.8395
+  Fold 3: Acc=0.7171, AUC=0.8239
+  Fold 4: Acc=0.7364, AUC=0.8248
+  Fold 5: Acc=0.7171, AUC=0.8019
+
+Within-Study Mean Accuracy: 0.7295 ± 0.0169
+Within-Study Mean AUC: 0.8134 ± 0.0219
+
+--- Leave-One-Study-Out Validation ---
+  Left out Aho: Acc=0.6489, AUC=0.7597 (n=131)
+  Left out Jo: Acc=0.5756, AUC=0.5427 (n=172)
+  Left out Keshavarzian: Acc=0.5538, AUC=0.4636 (n=65)
+  Left out Nishiwaki: Acc=0.5194, AUC=0.7569 (n=360)
+  Left out Petrov: Acc=0.6235, AUC=0.6815 (n=162)
+  Left out Tan: Acc=0.7050, AUC=0.6996 (n=200)
+  Left out Zhang: Acc=0.7450, AUC=0.8214 (n=200)
+
+LOSO Mean Accuracy: 0.6245 ± 0.0756
+LOSO Mean AUC: 0.6751 ± 0.1184
+
+Generalization Gap: 0.1050 (10.5%)
+
+--- Training final model on all data ---
+
+Top 10 Important Features:
+  1. g__Ruthenibacterium: 0.025335
+  2. g__Faecalibacterium: 0.016908
+  3. g__Bifidobacterium: 0.015068
+  4. g__Alistipes: 0.014722
+  5. g__Akkermansia: 0.014166
+  6. g__Limosilactobacillus: 0.013112
+  7. g__Fusicatenibacter: 0.013024
+  8. g__Mesosutterella: 0.012328
+  9. g__Lactobacillus: 0.012058
+  10. g__CAG-83: 0.011210
+
+================================================================================
+COMPARISON SUMMARY
+================================================================================
+
+Model                          Within-Study         LOSO          Gap     LOSO AUC
+--------------------------------------------------------------------------------
+Unweighted (Baseline)                 72.9%        62.4%        10.5%       0.6751
+WIS (Impact Score Weighted)           72.9%        62.4%        10.5%       0.6751
+WES (Effect Size Weighted)            72.9%        62.4%        10.5%       0.6751
+WR (Robustness Weighted)              72.9%        62.4%        10.5%       0.6751
+
+✓ Best LOSO Accuracy: Unweighted (Baseline) (62.4%)
+✓ Smallest Gen. Gap: Unweighted (Baseline) (10.5%)
+
+✓ Results saved to: /Users/raleigh/Desktop/FIG/Romano_classifier/16S/phase1_results/phase1_results_20251014_104118.json
+✓ Summary report saved to: /Users/raleigh/Desktop/FIG/Romano_classifier/16S/phase1_results/phase1_summary_20251014_104118.txt
+
+================================================================================
+PHASE 1 COMPLETE!
+================================================================================

@@ -1,0 +1,93 @@
+{
+  "timestamp": "20251014_155448",
+  "new_metrics": {
+    "directionality_consistency": {
+      "description": "Directional reliability across studies",
+      "range": [
+        0.4,
+        1.0
+      ],
+      "mean": 0.808365556515267
+    },
+    "hierarchical_coherence": {
+      "description": "Taxonomic hierarchy consistency",
+      "range": [
+        0.0,
+        0.5
+      ],
+      "mean": 0.15
+    }
+  },
+  "baselines": {
+    "Phase 1 (all features)": 0.7326,
+    "Phase 3 (RF \u00d7 WR)": 0.7442,
+    "Phase 4A/4C (ensemble)": 0.7597
+  },
+  "experiments": [
+    {
+      "name": "RF_x_DirectionalConsistency",
+      "data_type": "raw",
+      "accuracy": 0.7286821705426356,
+      "auc": 0.8076687866927593,
+      "threshold": 0.667516697240448
+    },
+    {
+      "name": "RF_x_HierarchicalCoherence",
+      "data_type": "raw",
+      "accuracy": 0.751937984496124,
+      "auc": 0.790728962818004,
+      "threshold": 0.552153959954631
+    },
+    {
+      "name": "RF_x_Robustness + ImpactWeight_Quadratic",
+      "data_type": "raw",
+      "accuracy": 0.7209302325581395,
+      "auc": 0.8182485322896281,
+      "threshold": 0.7052887462952655
+    },
+    {
+      "name": "RF_x_Robustness + ImpactWeight_Cubic",
+      "data_type": "raw",
+      "accuracy": 0.7596899224806202,
+      "auc": 0.8173923679060666,
+      "threshold": 0.4477668801511499
+    },
+    {
+      "name": "RF_x_Robustness + ImpactWeight_Exponential",
+      "data_type": "raw",
+      "accuracy": 0.748062015503876,
+      "auc": 0.8188600782778864,
+      "threshold": 0.5601961590171475
+    },
+    {
+      "name": "RF_x_Robustness (CLR data)",
+      "data_type": "clr",
+      "accuracy": 0.7403100775193798,
+      "auc": 0.7916462818003914,
+      "threshold": 0.5707053835532598
+    },
+    {
+      "name": "RF_x_DirectionalConsistency (CLR data)",
+      "data_type": "clr",
+      "accuracy": 0.7054263565891473,
+      "auc": 0.7701810176125244,
+      "threshold": 0.6018562144475312
+    },
+    {
+      "name": "RF_x_DirectionalConsistency + ImpactWeight_Quadratic",
+      "data_type": "raw",
+      "accuracy": 0.7209302325581395,
+      "auc": 0.8045499021526419,
+      "threshold": 0.7097768794653146
+    }
+  ],
+  "best": {
+    "name": "RF_x_Robustness + ImpactWeight_Cubic",
+    "data_type": "raw",
+    "accuracy": 0.7596899224806202,
+    "auc": 0.8173923679060666,
+    "threshold": 0.4477668801511499
+  },
+  "improvement_vs_baseline": 2.7089922480620143,
+  "improvement_vs_phase4a": -0.001007751937986967
+}

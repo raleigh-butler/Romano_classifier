@@ -1,0 +1,65 @@
+================================================================================
+PHASE 2: SMG CLASSIFIER WITH PHYLOGENETIC AGGREGATES - SUMMARY
+================================================================================
+
+Date: 2025-10-14 15:17:52
+Model: Random Forest (WR weighting + phylogenetic aggregates)
+Data: Shotgun Metagenomics (species-level)
+
+Dataset:
+  Total samples: 1265
+  Total features: 5068
+  Phylogenetic aggregates added: 103
+
+================================================================================
+TEST SET PERFORMANCE
+================================================================================
+
+Accuracy: 0.7233 (72.3%)
+AUC: 0.7655
+
+Confusion Matrix:
+                 Predicted HC    Predicted PD
+  True HC                  66              39
+  True PD                  31             117
+
+Sensitivity: 0.7905
+Specificity: 0.6286
+Precision: 0.7500
+
+================================================================================
+COMPARISON TO 16S BASELINE
+================================================================================
+
+16S (Phase 1):  73.3% accuracy, 0.8302 AUC
+SMG (this run): 72.3% accuracy, 0.7655 AUC
+Difference:     -1.0 percentage points, -0.0647 AUC
+
+================================================================================
+TOP 20 FEATURES WITH PD/HC DIRECTIONALITY
+================================================================================
+
+Rank   Dir  Feature                                                      Importance   P-value   
+----------------------------------------------------------------------------------------------------
+1      PD↑  Streptococcus_mutans_ref_mOTU_v3_01605                       0.012202     0.0000    
+2      PD↑  Lactobacillus_gasseri_ref_mOTU_v3_01039                      0.007426     0.0000    
+3      HC↑  Faecalibacterium_prausnitzii_ref_mOTU_v3_06112               0.007179     0.0000    
+4      HC↑  Clostridium_sp._ref_mOTU_v3_03680                            0.007168     0.0000    
+5      PD↑  Scardovia_wiggsiae_ref_mOTU_v3_11969                         0.007090     0.0000    
+6      PD↑  Phylum_Actinomycetota                                        0.006553     0.0000    
+7      PD↑  Family_Bifidobacteriaceae                                    0.006075     0.0000    
+8      HC↑  Family_Butyricicoccaceae                                     0.005351     0.0000    
+9      PD↑  Anaerotruncus_rubiinfantis_ref_mOTU_v3_09169                 0.004926     0.0000    
+10     HC↑  Roseburia_inulinivorans_ref_mOTU_v3_00860                    0.004751     0.0000    
+11     PD↑  Class_Actinomycetes                                          0.004489     0.0000    
+12     PD↑  Clostridiales_Family_XIII._Incertae_Sedis_species_incertae   0.004396     0.0000    
+13     PD↑  Ruthenibacterium_lactatiformans_ref_mOTU_v3_04716            0.004385     0.0000    
+14     PD↑  Clostridium_sp._Marseille-P3244_ref_mOTU_v3_10248            0.004357     0.0000    
+15     HC↑  Clostridiales_species_incertae_sedis_meta_mOTU_v3_14166      0.004232     0.0000    
+16     PD↑  Order_Bifidobacteriales                                      0.004173     0.0000    
+17     HC↑  Lachnospiraceae_species_incertae_sedis_ext_mOTU_v3_18135     0.004109     0.0000    
+18     PD↑  Firmicutes_sp._ref_mOTU_v3_02743                             0.004098     0.0000    
+19     HC↑  Family_Lachnospiraceae                                       0.004022     0.0123    
+20     PD↑  Clostridium_leptum_ref_mOTU_v3_03688                         0.003944     0.0000    
+
+Top 20 breakdown: 7 phylogenetic aggregates, 13 species-level

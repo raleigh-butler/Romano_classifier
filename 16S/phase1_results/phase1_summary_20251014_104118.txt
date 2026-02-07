@@ -1,0 +1,75 @@
+================================================================================
+PHASE 1: 16S RANDOM FOREST CLASSIFIER - SUMMARY REPORT
+================================================================================
+
+Date: 2025-10-14 10:41:18
+Dataset: 16S genus-level data
+Samples: 1,290 (7 studies)
+Features: ~1,293 bacterial genera
+
+================================================================================
+COMPARISON RESULTS
+================================================================================
+
+Model                          Within-Study         LOSO          Gap     LOSO AUC
+--------------------------------------------------------------------------------
+Unweighted (Baseline)                 72.9%        62.4%        10.5%       0.6751
+WIS (Impact Score Weighted)           72.9%        62.4%        10.5%       0.6751
+WES (Effect Size Weighted)            72.9%        62.4%        10.5%       0.6751
+WR (Robustness Weighted)              72.9%        62.4%        10.5%       0.6751
+
+================================================================================
+KEY FINDINGS
+================================================================================
+
+Best LOSO Accuracy: Unweighted (Baseline)
+  - Accuracy: 62.4%
+  - AUC: 0.6751
+
+Smallest Generalization Gap: Unweighted (Baseline)
+  - Gap: 10.5%
+
+================================================================================
+DETAILED LOSO RESULTS BY STUDY
+================================================================================
+
+
+Unweighted (Baseline):
+----------------------------------------
+  Aho                  Acc:  64.9% AUC: 0.7597 (n=131)
+  Jo                   Acc:  57.6% AUC: 0.5427 (n=172)
+  Keshavarzian         Acc:  55.4% AUC: 0.4636 (n=65)
+  Nishiwaki            Acc:  51.9% AUC: 0.7569 (n=360)
+  Petrov               Acc:  62.3% AUC: 0.6815 (n=162)
+  Tan                  Acc:  70.5% AUC: 0.6996 (n=200)
+  Zhang                Acc:  74.5% AUC: 0.8214 (n=200)
+
+WIS (Impact Score Weighted):
+----------------------------------------
+  Aho                  Acc:  64.9% AUC: 0.7597 (n=131)
+  Jo                   Acc:  57.6% AUC: 0.5427 (n=172)
+  Keshavarzian         Acc:  55.4% AUC: 0.4636 (n=65)
+  Nishiwaki            Acc:  51.9% AUC: 0.7569 (n=360)
+  Petrov               Acc:  62.3% AUC: 0.6815 (n=162)
+  Tan                  Acc:  70.5% AUC: 0.6996 (n=200)
+  Zhang                Acc:  74.5% AUC: 0.8214 (n=200)
+
+WES (Effect Size Weighted):
+----------------------------------------
+  Aho                  Acc:  64.9% AUC: 0.7597 (n=131)
+  Jo                   Acc:  57.6% AUC: 0.5427 (n=172)
+  Keshavarzian         Acc:  55.4% AUC: 0.4636 (n=65)
+  Nishiwaki            Acc:  51.9% AUC: 0.7569 (n=360)
+  Petrov               Acc:  62.3% AUC: 0.6815 (n=162)
+  Tan                  Acc:  70.5% AUC: 0.6996 (n=200)
+  Zhang                Acc:  74.5% AUC: 0.8214 (n=200)
+
+WR (Robustness Weighted):
+----------------------------------------
+  Aho                  Acc:  64.9% AUC: 0.7597 (n=131)
+  Jo                   Acc:  57.6% AUC: 0.5427 (n=172)
+  Keshavarzian         Acc:  55.4% AUC: 0.4636 (n=65)
+  Nishiwaki            Acc:  51.9% AUC: 0.7569 (n=360)
+  Petrov               Acc:  62.3% AUC: 0.6815 (n=162)
+  Tan                  Acc:  70.5% AUC: 0.6996 (n=200)
+  Zhang                Acc:  74.5% AUC: 0.8214 (n=200)

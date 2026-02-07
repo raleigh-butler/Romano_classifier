@@ -1,0 +1,68 @@
+================================================================================
+PHASE 1: TRAIN/TEST SPLIT - BLIND DISEASE PREDICTION
+================================================================================
+
+Date: 2025-10-14 15:01:47
+Model: WR (Robustness Weighted) with Phylogenetic Aggregates
+Features: 1718 (genera + phylogenetic aggregates)
+
+================================================================================
+TRAINING SET
+================================================================================
+
+Samples: 1032
+  - PD: 584 (56.6%)
+  - HC: 448 (43.4%)
+
+Performance:
+  - Accuracy: 0.9709 (97.1%)
+  - AUC: 0.9975
+
+================================================================================
+TEST SET (BLIND PREDICTION)
+================================================================================
+
+Samples: 258
+  - True PD: 146 (56.6%)
+  - True HC: 112 (43.4%)
+
+Performance:
+  - Accuracy: 0.7326 (73.3%)
+  - AUC: 0.8302
+
+Confusion Matrix:
+                 Predicted HC    Predicted PD
+  True HC                  67              45
+  True PD                  24             122
+
+Detailed Metrics:
+  - Sensitivity (True Positive Rate): 0.8356
+  - Specificity (True Negative Rate): 0.5982
+  - Precision (Positive Predictive Value): 0.7305
+
+================================================================================
+TOP 20 FEATURES WITH PD/HC DIRECTIONALITY
+================================================================================
+
+Rank   Dir  Feature                                  Importance   P-value   
+--------------------------------------------------------------------------------
+1      PD↑  g__Ruthenibacterium                      0.016579     0.0000    
+2      HC↑  Order_Lachnospirales                     0.011392     0.0000    
+3      PD↑  Phylum_Actinomycetota                    0.010990     0.0000    
+4      PD↑  g__Akkermansia                           0.009328     0.0003    
+5      HC↑  g__Faecalibacterium                      0.008931     0.0000    
+6      HC↑  g__Agathobacter                          0.008563     0.0000    
+7      PD↑  Family_Akkermansiaceae                   0.008166     0.0003    
+8      HC↑  g__Roseburia                             0.008157     0.0000    
+9      HC↑  Family_Lachnospiraceae                   0.008110     0.0000    
+10     PD↑  g__Alistipes                             0.008044     0.0000    
+11     PD↑  Family_Rikenellaceae                     0.007910     0.0000    
+12     PD↑  Order_Verrucomicrobiales                 0.007583     0.0003    
+13     HC↑  g__Mesosutterella                        0.007568     0.0000    
+14     PD↑  Phylum_Verrucomicrobiota                 0.007514     0.0001    
+15     PD↑  Order_Peptostreptococcales               0.007253     0.0000    
+16     PD↑  Family_Bifidobacteriaceae                0.007136     0.0000    
+17     HC↑  Class_Clostridia                         0.007044     0.0056    
+18     PD↑  Class_Actinomycetes                      0.007020     0.0000    
+19     n.s. g__Blautia_A                             0.006863     0.3934    
+20     HC↑  Family_Prevotellaceae                    0.006854     0.0000    

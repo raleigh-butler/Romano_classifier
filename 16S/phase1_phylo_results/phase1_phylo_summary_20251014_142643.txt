@@ -1,0 +1,75 @@
+================================================================================
+PHASE 1: 16S RF CLASSIFIER WITH PHYLOGENETIC AGGREGATES - SUMMARY
+================================================================================
+
+Date: 2025-10-14 14:26:43
+Dataset: 16S genus-level data WITH phylogenetic aggregates
+Samples: 1,290 (7 studies)
+Features: ~1,293 genera + Family/Order/Class/Phylum aggregates
+
+================================================================================
+COMPARISON RESULTS
+================================================================================
+
+Model                          Within-Study         LOSO          Gap     LOSO AUC
+--------------------------------------------------------------------------------
+Unweighted (Baseline)                 73.7%        62.3%        11.4%       0.6809
+WIS (Impact Score Weighted)           73.6%        62.1%        11.5%       0.6805
+WES (Effect Size Weighted)            73.2%        61.5%        11.6%       0.6643
+WR (Robustness Weighted)              73.5%        62.6%        10.9%       0.6840
+
+================================================================================
+KEY FINDINGS
+================================================================================
+
+Best LOSO Accuracy: WR (Robustness Weighted)
+  - Accuracy: 62.6%
+  - AUC: 0.6840
+
+Smallest Generalization Gap: WR (Robustness Weighted)
+  - Gap: 10.9%
+
+================================================================================
+DETAILED LOSO RESULTS BY STUDY
+================================================================================
+
+
+Unweighted (Baseline):
+----------------------------------------
+  Aho                  Acc:  65.6% AUC: 0.7549 (n=131)
+  Jo                   Acc:  60.5% AUC: 0.5752 (n=172)
+  Keshavarzian         Acc:  50.8% AUC: 0.5073 (n=65)
+  Nishiwaki            Acc:  54.7% AUC: 0.7767 (n=360)
+  Petrov               Acc:  59.3% AUC: 0.6152 (n=162)
+  Tan                  Acc:  70.0% AUC: 0.7191 (n=200)
+  Zhang                Acc:  75.5% AUC: 0.8182 (n=200)
+
+WIS (Impact Score Weighted):
+----------------------------------------
+  Aho                  Acc:  64.9% AUC: 0.7490 (n=131)
+  Jo                   Acc:  58.1% AUC: 0.5585 (n=172)
+  Keshavarzian         Acc:  53.8% AUC: 0.5127 (n=65)
+  Nishiwaki            Acc:  53.3% AUC: 0.7891 (n=360)
+  Petrov               Acc:  61.1% AUC: 0.6273 (n=162)
+  Tan                  Acc:  69.5% AUC: 0.7012 (n=200)
+  Zhang                Acc:  74.0% AUC: 0.8257 (n=200)
+
+WES (Effect Size Weighted):
+----------------------------------------
+  Aho                  Acc:  65.6% AUC: 0.7379 (n=131)
+  Jo                   Acc:  58.1% AUC: 0.5619 (n=172)
+  Keshavarzian         Acc:  49.2% AUC: 0.4564 (n=65)
+  Nishiwaki            Acc:  54.2% AUC: 0.7711 (n=360)
+  Petrov               Acc:  58.0% AUC: 0.5858 (n=162)
+  Tan                  Acc:  69.0% AUC: 0.7145 (n=200)
+  Zhang                Acc:  76.5% AUC: 0.8229 (n=200)
+
+WR (Robustness Weighted):
+----------------------------------------
+  Aho                  Acc:  63.4% AUC: 0.7555 (n=131)
+  Jo                   Acc:  59.9% AUC: 0.5729 (n=172)
+  Keshavarzian         Acc:  53.8% AUC: 0.4982 (n=65)
+  Nishiwaki            Acc:  55.3% AUC: 0.7896 (n=360)
+  Petrov               Acc:  60.5% AUC: 0.6295 (n=162)
+  Tan                  Acc:  70.0% AUC: 0.7260 (n=200)
+  Zhang                Acc:  75.5% AUC: 0.8163 (n=200)

@@ -1,0 +1,33 @@
+================================================================================
+PHASE 4A: ENSEMBLE OPTIMIZATION - SUMMARY
+================================================================================
+
+Date: 2025-10-14 15:31:25
+
+APPROACH
+--------------------------------------------------------------------------------
+1. Selected top 20 RF × WR features
+2. Engineered 10 new features (ratios, diversity)
+3. Trained 2 models: RF, LogisticRegression
+4. Created voting ensemble
+5. Optimized decision threshold
+
+INDIVIDUAL MODEL PERFORMANCE
+--------------------------------------------------------------------------------
+Random Forest:        0.7093 (70.9%)
+Logistic Regression:  0.6589 (65.9%)
+
+ENSEMBLE PERFORMANCE
+--------------------------------------------------------------------------------
+Default (threshold=0.5):  0.6977 (69.8%)
+Optimized (threshold=0.559): 0.7287 (72.9%)
+AUC: 0.8039
+
+COMPARISON
+--------------------------------------------------------------------------------
+Phase 1 baseline:     0.7326 (73.3%)
+Phase 3 best:         0.7442 (74.4%)
+Phase 4A ensemble:    0.7287 (72.9%)
+
+Improvement: -0.4 percentage points vs baseline
+Improvement: -1.6 percentage points vs Phase 3

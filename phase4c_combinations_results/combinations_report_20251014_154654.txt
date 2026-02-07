@@ -1,0 +1,65 @@
+================================================================================
+PHASE 4C: COMPREHENSIVE COMBINATIONS TEST - REPORT
+================================================================================
+
+Date: 2025-10-14 15:46:54
+Total combinations tested: 12
+
+================================================================================
+TOP 10 COMBINATIONS
+================================================================================
+
+1. RF_x_Robustness + No_Weight
+   Accuracy: 0.7597 (76.0%)
+   AUC: 0.8197
+
+2. RF_x_Robustness + Weight_Robustness
+   Accuracy: 0.7597 (76.0%)
+   AUC: 0.8176
+
+3. RF_x_Robustness + Weight_ImpactScore
+   Accuracy: 0.7558 (75.6%)
+   AUC: 0.8189
+
+4. RF_x_Robustness + Weight_EffectSize
+   Accuracy: 0.7558 (75.6%)
+   AUC: 0.8198
+
+5. RF_x_ImpactScore + Weight_ImpactScore
+   Accuracy: 0.7326 (73.3%)
+   AUC: 0.7989
+
+6. RF_x_ImpactScore + No_Weight
+   Accuracy: 0.7287 (72.9%)
+   AUC: 0.7984
+
+7. RF_x_ImpactScore + Weight_Robustness
+   Accuracy: 0.7287 (72.9%)
+   AUC: 0.7967
+
+8. RF_x_ImpactScore + Weight_EffectSize
+   Accuracy: 0.7287 (72.9%)
+   AUC: 0.7982
+
+9. RF_x_EffectSize + Weight_Robustness
+   Accuracy: 0.7248 (72.5%)
+   AUC: 0.7688
+
+10. RF_x_EffectSize + Weight_ImpactScore
+   Accuracy: 0.7209 (72.1%)
+   AUC: 0.7700
+
+================================================================================
+BEST COMBINATION
+================================================================================
+
+Selection: RF_x_Robustness
+Weighting: No_Weight
+Accuracy:  0.7597 (76.0%)
+AUC:       0.8197
+Threshold: 0.480
+
+Baseline (Phase 1):  73.3%
+Phase 4A:            76.0%
+Phase 4C (best):     76.0%
+Improvement:         +2.7%

@@ -1,0 +1,209 @@
+{
+  "timestamp": "20251015_132407",
+  "algorithms_tested": [
+    "RandomForest",
+    "GradientBoosting",
+    "LightGBM",
+    "CatBoost",
+    "NeuralNetwork",
+    "SVM",
+    "NaiveBayes",
+    "LogisticRegression"
+  ],
+  "standard_evaluation": [
+    {
+      "algorithm": "LightGBM",
+      "accuracy": 0.751937984496124,
+      "auc": 0.8142734833659492,
+      "threshold": 0.7336904059348026,
+      "tn": 87,
+      "fp": 25,
+      "fn": 39,
+      "tp": 107,
+      "sensitivity": 0.7328767123287672,
+      "specificity": 0.7767857142857143
+    },
+    {
+      "algorithm": "RandomForest",
+      "accuracy": 0.748062015503876,
+      "auc": 0.8155577299412916,
+      "threshold": 0.49862272791428613,
+      "tn": 70,
+      "fp": 42,
+      "fn": 23,
+      "tp": 123,
+      "sensitivity": 0.8424657534246576,
+      "specificity": 0.625
+    },
+    {
+      "algorithm": "CatBoost",
+      "accuracy": 0.7248062015503876,
+      "auc": 0.8108488258317026,
+      "threshold": 0.7505528241142354,
+      "tn": 91,
+      "fp": 21,
+      "fn": 50,
+      "tp": 96,
+      "sensitivity": 0.6575342465753424,
+      "specificity": 0.8125
+    },
+    {
+      "algorithm": "NeuralNetwork",
+      "accuracy": 0.7248062015503876,
+      "auc": 0.7640655577299413,
+      "threshold": 0.6626892335198805,
+      "tn": 77,
+      "fp": 35,
+      "fn": 36,
+      "tp": 110,
+      "sensitivity": 0.7534246575342466,
+      "specificity": 0.6875
+    },
+    {
+      "algorithm": "GradientBoosting",
+      "accuracy": 0.7209302325581395,
+      "auc": 0.8211227984344424,
+      "threshold": 0.9044035892559047,
+      "tn": 97,
+      "fp": 15,
+      "fn": 57,
+      "tp": 89,
+      "sensitivity": 0.6095890410958904,
+      "specificity": 0.8660714285714286
+    },
+    {
+      "algorithm": "SVM",
+      "accuracy": 0.6937984496124031,
+      "auc": 0.7579500978473581,
+      "threshold": 0.6619910762123724,
+      "tn": 89,
+      "fp": 23,
+      "fn": 56,
+      "tp": 90,
+      "sensitivity": 0.6164383561643836,
+      "specificity": 0.7946428571428571
+    },
+    {
+      "algorithm": "LogisticRegression",
+      "accuracy": 0.6782945736434108,
+      "auc": 0.7096991193737769,
+      "threshold": 0.4690768900809651,
+      "tn": 57,
+      "fp": 55,
+      "fn": 28,
+      "tp": 118,
+      "sensitivity": 0.8082191780821918,
+      "specificity": 0.5089285714285714
+    },
+    {
+      "algorithm": "NaiveBayes",
+      "accuracy": 0.6666666666666666,
+      "auc": 0.7041646281800391,
+      "threshold": 0.32689986753108274,
+      "tn": 65,
+      "fp": 47,
+      "fn": 39,
+      "tp": 107,
+      "sensitivity": 0.7328767123287672,
+      "specificity": 0.5803571428571429
+    }
+  ],
+  "best_ensemble": {
+    "algorithms": [
+      "LightGBM",
+      "RandomForest",
+      "CatBoost"
+    ],
+    "accuracy": 0.7325581395348837,
+    "auc": 0.8236912915851272,
+    "threshold": 0.18347848408958392
+  },
+  "cost_sensitive_results": [
+    {
+      "scenario": "Equal Cost (FN=1, FP=1)",
+      "fn_cost": 1.0,
+      "fp_cost": 1.0,
+      "threshold": 0.5249361454959145,
+      "accuracy": 0.748062015503876,
+      "cost_weighted_accuracy": 0.748062015503876,
+      "fn": 22,
+      "fp": 43,
+      "tn": 69,
+      "tp": 124,
+      "sensitivity": 0.8493150684931506,
+      "specificity": 0.6160714285714286
+    },
+    {
+      "scenario": "FN 2x worse (FN=2, FP=1)",
+      "fn_cost": 2.0,
+      "fp_cost": 1.0,
+      "threshold": 0.2924933629329773,
+      "accuracy": 0.7170542635658915,
+      "cost_weighted_accuracy": 0.8094059405940595,
+      "fn": 4,
+      "fp": 69,
+      "tn": 43,
+      "tp": 142,
+      "sensitivity": 0.9726027397260274,
+      "specificity": 0.38392857142857145
+    },
+    {
+      "scenario": "FN 3x worse (FN=3, FP=1)",
+      "fn_cost": 3.0,
+      "fp_cost": 1.0,
+      "threshold": 0.2924933629329773,
+      "accuracy": 0.7170542635658915,
+      "cost_weighted_accuracy": 0.8527272727272728,
+      "fn": 4,
+      "fp": 69,
+      "tn": 43,
+      "tp": 142,
+      "sensitivity": 0.9726027397260274,
+      "specificity": 0.38392857142857145
+    },
+    {
+      "scenario": "FP 2x worse (FN=1, FP=2)",
+      "fn_cost": 1.0,
+      "fp_cost": 2.0,
+      "threshold": 0.8047067498983081,
+      "accuracy": 0.6937984496124031,
+      "cost_weighted_accuracy": 0.7594594594594595,
+      "fn": 69,
+      "fp": 10,
+      "tn": 102,
+      "tp": 77,
+      "sensitivity": 0.5273972602739726,
+      "specificity": 0.9107142857142857
+    },
+    {
+      "scenario": "FN 5x worse (FN=5, FP=1)",
+      "fn_cost": 5.0,
+      "fp_cost": 1.0,
+      "threshold": 0.18347848408958392,
+      "accuracy": 0.6821705426356589,
+      "cost_weighted_accuracy": 0.8978622327790974,
+      "fn": 1,
+      "fp": 81,
+      "tn": 31,
+      "tp": 145,
+      "sensitivity": 0.9931506849315068,
+      "specificity": 0.2767857142857143
+    }
+  ],
+  "comparison": {
+    "phase4a_baseline": 0.7597,
+    "best_single": {
+      "algorithm": "LightGBM",
+      "accuracy": 0.751937984496124,
+      "auc": 0.8142734833659492,
+      "threshold": 0.7336904059348026,
+      "tn": 87,
+      "fp": 25,
+      "fn": 39,
+      "tp": 107,
+      "sensitivity": 0.7328767123287672,
+      "specificity": 0.7767857142857143
+    },
+    "best_ensemble": 0.7325581395348837
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "timestamp": "20251014_153125",
+  "approach": "Ensemble with Feature Engineering",
+  "features": {
+    "n_selected": 20,
+    "n_engineered": 10,
+    "n_total": 30,
+    "top_20_features": [
+      "g__Ruthenibacterium",
+      "g__Akkermansia",
+      "g__Faecalibacterium",
+      "g__Agathobacter",
+      "g__Roseburia",
+      "g__Alistipes",
+      "g__Mesosutterella",
+      "g__Fusicatenibacter",
+      "g__UBA4285",
+      "g__Limiplasma",
+      "g__Copromonas",
+      "g__Scatomorpha",
+      "g__CAG-41",
+      "g__Ventrimonas",
+      "g__CAG-83",
+      "Order_Lachnospirales",
+      "g__Ruminococcus_D",
+      "Phylum_Actinomycetota",
+      "g__Enterococcus_B",
+      "g__Limosilactobacillus"
+    ],
+    "engineered_features": [
+      "PD_HC_ratio",
+      "PD_score",
+      "HC_score",
+      "Akkermansia_Faecalibacterium_ratio",
+      "Bifidobacterium_Roseburia_ratio",
+      "Actinomycetota_Lachnospiraceae_ratio",
+      "Lactobacillus_Agathobacter_ratio",
+      "shannon_diversity",
+      "simpson_index",
+      "richness"
+    ]
+  },
+  "individual_models": {
+    "RandomForest": {
+      "accuracy": 0.7093023255813954,
+      "auc": 0.8096257338551859
+    },
+    "LogisticRegression": {
+      "accuracy": 0.6589147286821705,
+      "auc": 0.6858488258317025
+    }
+  },
+  "ensemble": {
+    "default_threshold": {
+      "threshold": 0.5,
+      "accuracy": 0.6976744186046512,
+      "auc": 0.8039383561643836
+    },
+    "optimized_threshold": {
+      "threshold": 0.5589554857315258,
+      "accuracy": 0.7286821705426356,
+      "auc": 0.8039383561643836,
+      "sensitivity": 0.6986301369863014,
+      "specificity": 0.7678571428571429,
+      "precision": 0.796875,
+      "confusion_matrix": {
+        "tn": 86,
+        "fp": 26,
+        "fn": 44,
+        "tp": 102
+      }
+    }
+  },
+  "comparison": {
+    "baseline_phase1": 0.7326,
+    "best_phase3": 0.7442,
+    "phase4a_ensemble": 0.7286821705426356,
+    "improvement_vs_baseline": -0.003917829457364408,
+    "improvement_vs_phase3": -0.015517829457364352
+  }
+}

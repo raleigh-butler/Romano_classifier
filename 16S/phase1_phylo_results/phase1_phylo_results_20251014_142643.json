@@ -1,0 +1,734 @@
+[
+  {
+    "model_name": "Unweighted (Baseline)",
+    "n_samples": 1290,
+    "n_features": 1718,
+    "n_pd": 730,
+    "n_healthy": 560,
+    "studies": [
+      "Aho",
+      "Jo",
+      "Keshavarzian",
+      "Nishiwaki",
+      "Petrov",
+      "Tan",
+      "Zhang"
+    ],
+    "within_study": {
+      "mean_accuracy": 0.7372093023255814,
+      "std_accuracy": 0.02198053779652377,
+      "mean_auc": 0.8102372798434441,
+      "std_auc": 0.021556523325512278,
+      "fold_accuracies": [
+        0.7403100775193798,
+        0.751937984496124,
+        0.7054263565891473,
+        0.7674418604651163,
+        0.7209302325581395
+      ],
+      "fold_aucs": [
+        0.7797822896281801,
+        0.8430772994129158,
+        0.8127446183953034,
+        0.8200220156555773,
+        0.7955601761252447
+      ]
+    },
+    "loso": {
+      "mean_accuracy": 0.6233781192737344,
+      "std_accuracy": 0.07997580696567805,
+      "mean_auc": 0.680939177264789,
+      "std_auc": 0.10730345556024563,
+      "study_results": [
+        {
+          "study": "Aho",
+          "n_samples": 131,
+          "n_pd": 103,
+          "n_healthy": 28,
+          "accuracy": 0.6564885496183206,
+          "auc": 0.7548543689320388
+        },
+        {
+          "study": "Jo",
+          "n_samples": 172,
+          "n_pd": 106,
+          "n_healthy": 66,
+          "accuracy": 0.6046511627906976,
+          "auc": 0.5751858204688394
+        },
+        {
+          "study": "Keshavarzian",
+          "n_samples": 65,
+          "n_pd": 55,
+          "n_healthy": 10,
+          "accuracy": 0.5076923076923077,
+          "auc": 0.5072727272727272
+        },
+        {
+          "study": "Nishiwaki",
+          "n_samples": 360,
+          "n_pd": 144,
+          "n_healthy": 216,
+          "accuracy": 0.5472222222222223,
+          "auc": 0.7766525205761315
+        },
+        {
+          "study": "Petrov",
+          "n_samples": 162,
+          "n_pd": 71,
+          "n_healthy": 91,
+          "accuracy": 0.5925925925925926,
+          "auc": 0.6152298405819533
+        },
+        {
+          "study": "Tan",
+          "n_samples": 200,
+          "n_pd": 134,
+          "n_healthy": 66,
+          "accuracy": 0.7,
+          "auc": 0.7191316146540027
+        },
+        {
+          "study": "Zhang",
+          "n_samples": 200,
+          "n_pd": 117,
+          "n_healthy": 83,
+          "accuracy": 0.755,
+          "auc": 0.8182473483678303
+        }
+      ]
+    },
+    "generalization_gap": 0.11383118305184692,
+    "top_20_features": [
+      [
+        "g__Ruthenibacterium",
+        0.015195505517932481
+      ],
+      [
+        "Phylum_Actinomycetota",
+        0.009446217363653104
+      ],
+      [
+        "g__Faecalibacterium",
+        0.009133665068097326
+      ],
+      [
+        "Family_Eubacteriaceae",
+        0.008692171925368669
+      ],
+      [
+        "g__Limiplasma",
+        0.00867522995377989
+      ],
+      [
+        "g__Lactobacillus",
+        0.008539184463016096
+      ],
+      [
+        "g__Fusicatenibacter",
+        0.008363886042945369
+      ],
+      [
+        "Class_Bacilli",
+        0.008169716840192538
+      ],
+      [
+        "Family_Rikenellaceae",
+        0.00815711970326952
+      ],
+      [
+        "g__Roseburia",
+        0.008145600581063754
+      ],
+      [
+        "Class_Actinomycetes",
+        0.008033977509886827
+      ],
+      [
+        "g__Mesosutterella",
+        0.007873417944712507
+      ],
+      [
+        "g__Akkermansia",
+        0.007870306185321068
+      ],
+      [
+        "g__Alistipes",
+        0.007766443814231199
+      ],
+      [
+        "g__Limosilactobacillus",
+        0.007631883366166693
+      ],
+      [
+        "Family_Lactobacillaceae",
+        0.007601638795954547
+      ],
+      [
+        "Order_Christensenellales",
+        0.007555678235756389
+      ],
+      [
+        "Order_Bifidobacteriales",
+        0.007500787222134012
+      ],
+      [
+        "Family_Lachnospiraceae",
+        0.007476100811443415
+      ],
+      [
+        "Family_Akkermansiaceae",
+        0.007471946774251395
+      ]
+    ]
+  },
+  {
+    "model_name": "WIS (Impact Score Weighted)",
+    "n_samples": 1290,
+    "n_features": 1718,
+    "n_pd": 730,
+    "n_healthy": 560,
+    "studies": [
+      "Aho",
+      "Jo",
+      "Keshavarzian",
+      "Nishiwaki",
+      "Petrov",
+      "Tan",
+      "Zhang"
+    ],
+    "within_study": {
+      "mean_accuracy": 0.7364341085271318,
+      "std_accuracy": 0.00883856918681504,
+      "mean_auc": 0.81176614481409,
+      "std_auc": 0.019030344289980062,
+      "fold_accuracies": [
+        0.751937984496124,
+        0.7403100775193798,
+        0.7286821705426356,
+        0.7325581395348837,
+        0.7286821705426356
+      ],
+      "fold_aucs": [
+        0.7802103718199608,
+        0.8389187866927593,
+        0.8186154598825832,
+        0.8142734833659491,
+        0.8068126223091977
+      ]
+    },
+    "loso": {
+      "mean_accuracy": 0.6211651847964648,
+      "std_accuracy": 0.07228620545275995,
+      "mean_auc": 0.6804801285159886,
+      "std_auc": 0.10944597960570704,
+      "study_results": [
+        {
+          "study": "Aho",
+          "n_samples": 131,
+          "n_pd": 103,
+          "n_healthy": 28,
+          "accuracy": 0.648854961832061,
+          "auc": 0.7489597780859917
+        },
+        {
+          "study": "Jo",
+          "n_samples": 172,
+          "n_pd": 106,
+          "n_healthy": 66,
+          "accuracy": 0.5813953488372093,
+          "auc": 0.558461978273299
+        },
+        {
+          "study": "Keshavarzian",
+          "n_samples": 65,
+          "n_pd": 55,
+          "n_healthy": 10,
+          "accuracy": 0.5384615384615384,
+          "auc": 0.5127272727272727
+        },
+        {
+          "study": "Nishiwaki",
+          "n_samples": 360,
+          "n_pd": 144,
+          "n_healthy": 216,
+          "accuracy": 0.5333333333333333,
+          "auc": 0.7890946502057614
+        },
+        {
+          "study": "Petrov",
+          "n_samples": 162,
+          "n_pd": 71,
+          "n_healthy": 91,
+          "accuracy": 0.6111111111111112,
+          "auc": 0.6273022751895991
+        },
+        {
+          "study": "Tan",
+          "n_samples": 200,
+          "n_pd": 134,
+          "n_healthy": 66,
+          "accuracy": 0.695,
+          "auc": 0.7011533242876526
+        },
+        {
+          "study": "Zhang",
+          "n_samples": 200,
+          "n_pd": 117,
+          "n_healthy": 83,
+          "accuracy": 0.74,
+          "auc": 0.8256616208423437
+        }
+      ]
+    },
+    "generalization_gap": 0.115268923730667,
+    "top_20_features": [
+      [
+        "g__Ruthenibacterium",
+        0.014143126559317685
+      ],
+      [
+        "g__Alistipes",
+        0.009047781964347423
+      ],
+      [
+        "Phylum_Actinomycetota",
+        0.008912215615419234
+      ],
+      [
+        "g__Faecalibacterium",
+        0.00886771623263861
+      ],
+      [
+        "Family_Rikenellaceae",
+        0.008851748295605285
+      ],
+      [
+        "Family_Eubacteriaceae",
+        0.00879717953083549
+      ],
+      [
+        "Class_Bacilli",
+        0.00869633004240597
+      ],
+      [
+        "Family_Lachnospiraceae",
+        0.008534152890033198
+      ],
+      [
+        "Family_Lactobacillaceae",
+        0.008449686930059694
+      ],
+      [
+        "g__Mesosutterella",
+        0.008032923576600808
+      ],
+      [
+        "Order_Bifidobacteriales",
+        0.007869063043222671
+      ],
+      [
+        "Order_Lachnospirales",
+        0.007737600027774984
+      ],
+      [
+        "g__Scatomorpha",
+        0.007556815051394492
+      ],
+      [
+        "g__Roseburia",
+        0.0075466934232584935
+      ],
+      [
+        "g__Agathobacter",
+        0.007483184798329292
+      ],
+      [
+        "g__Lactobacillus",
+        0.007481372641194733
+      ],
+      [
+        "g__Copromonas",
+        0.00747908576108289
+      ],
+      [
+        "g__Akkermansia",
+        0.007471703380180819
+      ],
+      [
+        "Order_Verrucomicrobiales",
+        0.00734404902445345
+      ],
+      [
+        "g__Blautia_A",
+        0.006959902349253644
+      ]
+    ]
+  },
+  {
+    "model_name": "WES (Effect Size Weighted)",
+    "n_samples": 1290,
+    "n_features": 1718,
+    "n_pd": 730,
+    "n_healthy": 560,
+    "studies": [
+      "Aho",
+      "Jo",
+      "Keshavarzian",
+      "Nishiwaki",
+      "Petrov",
+      "Tan",
+      "Zhang"
+    ],
+    "within_study": {
+      "mean_accuracy": 0.7317829457364341,
+      "std_accuracy": 0.008276804846535875,
+      "mean_auc": 0.8081090998043055,
+      "std_auc": 0.025440883489391004,
+      "fold_accuracies": [
+        0.7286821705426356,
+        0.7364341085271318,
+        0.7364341085271318,
+        0.7403100775193798,
+        0.7170542635658915
+      ],
+      "fold_aucs": [
+        0.7647994129158513,
+        0.8424045988258316,
+        0.820511252446184,
+        0.809931506849315,
+        0.8028987279843445
+      ]
+    },
+    "loso": {
+      "mean_accuracy": 0.6153007387157337,
+      "std_accuracy": 0.08669642963740878,
+      "mean_auc": 0.6643443370087007,
+      "std_auc": 0.1221047727853308,
+      "study_results": [
+        {
+          "study": "Aho",
+          "n_samples": 131,
+          "n_pd": 103,
+          "n_healthy": 28,
+          "accuracy": 0.6564885496183206,
+          "auc": 0.737864077669903
+        },
+        {
+          "study": "Jo",
+          "n_samples": 172,
+          "n_pd": 106,
+          "n_healthy": 66,
+          "accuracy": 0.5813953488372093,
+          "auc": 0.5618925100057177
+        },
+        {
+          "study": "Keshavarzian",
+          "n_samples": 65,
+          "n_pd": 55,
+          "n_healthy": 10,
+          "accuracy": 0.49230769230769234,
+          "auc": 0.4563636363636363
+        },
+        {
+          "study": "Nishiwaki",
+          "n_samples": 360,
+          "n_pd": 144,
+          "n_healthy": 216,
+          "accuracy": 0.5416666666666666,
+          "auc": 0.7710905349794239
+        },
+        {
+          "study": "Petrov",
+          "n_samples": 162,
+          "n_pd": 71,
+          "n_healthy": 91,
+          "accuracy": 0.5802469135802469,
+          "auc": 0.5858226280761492
+        },
+        {
+          "study": "Tan",
+          "n_samples": 200,
+          "n_pd": 134,
+          "n_healthy": 66,
+          "accuracy": 0.69,
+          "auc": 0.7144957033016734
+        },
+        {
+          "study": "Zhang",
+          "n_samples": 200,
+          "n_pd": 117,
+          "n_healthy": 83,
+          "accuracy": 0.765,
+          "auc": 0.8228812686644011
+        }
+      ]
+    },
+    "generalization_gap": 0.11648220702070045,
+    "top_20_features": [
+      [
+        "g__Ruthenibacterium",
+        0.015282884109237506
+      ],
+      [
+        "Phylum_Actinomycetota",
+        0.013204158161955394
+      ],
+      [
+        "Class_Actinomycetes",
+        0.01189180319081567
+      ],
+      [
+        "g__Faecalibacterium",
+        0.009655617217516949
+      ],
+      [
+        "g__Alistipes",
+        0.009562581430093914
+      ],
+      [
+        "Family_Eubacteriaceae",
+        0.009061775777201594
+      ],
+      [
+        "Phylum_Verrucomicrobiota",
+        0.008791348737557464
+      ],
+      [
+        "Family_Rikenellaceae",
+        0.008789301709256776
+      ],
+      [
+        "Order_Lachnospirales",
+        0.0085132886873022
+      ],
+      [
+        "Order_Verrucomicrobiales",
+        0.008282325298536211
+      ],
+      [
+        "g__Lactobacillus",
+        0.008208166649699254
+      ],
+      [
+        "Order_Bifidobacteriales",
+        0.008203039163659538
+      ],
+      [
+        "g__Mesosutterella",
+        0.008140329653924853
+      ],
+      [
+        "g__Roseburia",
+        0.00812063759040927
+      ],
+      [
+        "g__Limosilactobacillus",
+        0.00804948026796857
+      ],
+      [
+        "g__Agathobacter",
+        0.007813306202188279
+      ],
+      [
+        "g__Bifidobacterium",
+        0.007506442384315231
+      ],
+      [
+        "Class_Bacilli",
+        0.0074202256723068264
+      ],
+      [
+        "g__Scatomorpha",
+        0.007384006752346805
+      ],
+      [
+        "Family_Bifidobacteriaceae",
+        0.007312945401376523
+      ]
+    ]
+  },
+  {
+    "model_name": "WR (Robustness Weighted)",
+    "n_samples": 1290,
+    "n_features": 1718,
+    "n_pd": 730,
+    "n_healthy": 560,
+    "studies": [
+      "Aho",
+      "Jo",
+      "Keshavarzian",
+      "Nishiwaki",
+      "Petrov",
+      "Tan",
+      "Zhang"
+    ],
+    "within_study": {
+      "mean_accuracy": 0.7348837209302326,
+      "std_accuracy": 0.015230141631308916,
+      "mean_auc": 0.8125978473581214,
+      "std_auc": 0.022012278225398738,
+      "fold_accuracies": [
+        0.7364341085271318,
+        0.7403100775193798,
+        0.7170542635658915,
+        0.7596899224806202,
+        0.7209302325581395
+      ],
+      "fold_aucs": [
+        0.7824119373776908,
+        0.8465019569471625,
+        0.819410469667319,
+        0.8187377690802349,
+        0.7959271037181996
+      ]
+    },
+    "loso": {
+      "mean_accuracy": 0.626228940486589,
+      "std_accuracy": 0.07209130845299087,
+      "mean_auc": 0.6840037705784826,
+      "std_auc": 0.11044400407421424,
+      "study_results": [
+        {
+          "study": "Aho",
+          "n_samples": 131,
+          "n_pd": 103,
+          "n_healthy": 28,
+          "accuracy": 0.6335877862595419,
+          "auc": 0.7555478502080444
+        },
+        {
+          "study": "Jo",
+          "n_samples": 172,
+          "n_pd": 106,
+          "n_healthy": 66,
+          "accuracy": 0.5988372093023255,
+          "auc": 0.5728987993138936
+        },
+        {
+          "study": "Keshavarzian",
+          "n_samples": 65,
+          "n_pd": 55,
+          "n_healthy": 10,
+          "accuracy": 0.5384615384615384,
+          "auc": 0.4981818181818181
+        },
+        {
+          "study": "Nishiwaki",
+          "n_samples": 360,
+          "n_pd": 144,
+          "n_healthy": 216,
+          "accuracy": 0.5527777777777778,
+          "auc": 0.7896090534979424
+        },
+        {
+          "study": "Petrov",
+          "n_samples": 162,
+          "n_pd": 71,
+          "n_healthy": 91,
+          "accuracy": 0.6049382716049383,
+          "auc": 0.6294691224268688
+        },
+        {
+          "study": "Tan",
+          "n_samples": 200,
+          "n_pd": 134,
+          "n_healthy": 66,
+          "accuracy": 0.7,
+          "auc": 0.7260289461781998
+        },
+        {
+          "study": "Zhang",
+          "n_samples": 200,
+          "n_pd": 117,
+          "n_healthy": 83,
+          "accuracy": 0.755,
+          "auc": 0.8162908042426115
+        }
+      ]
+    },
+    "generalization_gap": 0.10865478044364363,
+    "top_20_features": [
+      [
+        "g__Ruthenibacterium",
+        0.014344302566887356
+      ],
+      [
+        "g__Lactobacillus",
+        0.008907394755011221
+      ],
+      [
+        "g__Faecalibacterium",
+        0.008892634552390253
+      ],
+      [
+        "Phylum_Actinomycetota",
+        0.008680422546400963
+      ],
+      [
+        "Family_Eubacteriaceae",
+        0.008360938475915933
+      ],
+      [
+        "g__Limiplasma",
+        0.008341531478945688
+      ],
+      [
+        "g__Akkermansia",
+        0.008250889279711442
+      ],
+      [
+        "g__Fusicatenibacter",
+        0.00824697286127305
+      ],
+      [
+        "g__Roseburia",
+        0.008094815868938275
+      ],
+      [
+        "Order_Lachnospirales",
+        0.007941328879358668
+      ],
+      [
+        "g__Limosilactobacillus",
+        0.007882983628845647
+      ],
+      [
+        "Family_Rikenellaceae",
+        0.007863106078552201
+      ],
+      [
+        "g__Mesosutterella",
+        0.007815658297446768
+      ],
+      [
+        "Family_Lachnospiraceae",
+        0.007764514364086726
+      ],
+      [
+        "Class_Bacilli",
+        0.00752287904702121
+      ],
+      [
+        "Class_Actinomycetes",
+        0.0074819062475112354
+      ],
+      [
+        "Order_Christensenellales",
+        0.007457679095857869
+      ],
+      [
+        "Order_Bifidobacteriales",
+        0.00741314151105214
+      ],
+      [
+        "g__Alistipes",
+        0.007376617549098293
+      ],
+      [
+        "Family_Lactobacillaceae",
+        0.007335289370060518
+      ]
+    ]
+  }
+]
